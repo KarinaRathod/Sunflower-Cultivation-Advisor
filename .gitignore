@@ -1,0 +1,21 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Streamlit
+.streamlit/config.toml
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Data (Optional: ignore if you don't want to upload large CSVs)
+# *.csv
